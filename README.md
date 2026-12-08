@@ -69,7 +69,7 @@ Explored machine learning and deep learning techniques for processing natural la
 
 ## Link to the Project Notebooks
 
-[View All Projects on Google Drive](https://colab.research.google.com/drive/1L4xl9yAA-bcXZA2OrHyGH56ltSuaR6wo?usp=drive_link)
+[View All Projects on Google Drive](https://drive.google.com/drive/folders/1Gn1n4K7MbD53ToF7E8WOZ84B9C2fYqMC?usp=drive_link)
 
 ## Tools and Technologies
 
